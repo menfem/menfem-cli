@@ -1,0 +1,24 @@
+{
+  "name": "menfem",
+  "version": "0.1.0",
+  "description": "MenFem in your terminal — live AI inference prices with provenance, open/closed cost spreads, claim checking against primary filings, knowledge-base search, and the public market-call record. Zero config, no API key.",
+  "keywords": ["ai", "llm", "inference", "pricing", "token-prices", "mcp", "research", "cli"],
+  "license": "MIT",
+  "author": "MenFem <hello@menfem.com> (https://menfem.com)",
+  "homepage": "https://menfem.com/developers",
+  "repository": { "type": "git", "url": "git+https://github.com/menfem/menfem-cli.git" },
+  "type": "module",
+  "bin": { "menfem": "./dist/index.js" },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepublishOnly": "npm run test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.1.0"
+  }
+}
